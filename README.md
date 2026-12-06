@@ -19,4 +19,4 @@ Ph.D. in Economics with 17+ years of teaching. I write and review graduate-level
 - [Elasticity Live Deck](https://sksaggi01-debug.github.io/lessons/elasticity-live-deck.html) — a lecture deck that recalculates as students type
 - [tax-dodge](https://github.com/sksaggi01-debug/tax-dodge) — two-player tax incidence game
 
-Contact: sarabjeet.bedi@austincc.edu
+Contact: sarabjeet.bedi@austincc.edu · [LinkedIn](https://www.linkedin.com/in/sarabjeet-bedi-263730196)
