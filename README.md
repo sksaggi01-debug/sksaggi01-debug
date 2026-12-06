@@ -5,6 +5,9 @@ Ph.D. in Economics with 17+ years of teaching. I write and review graduate-level
 
 **Portfolio:** https://sksaggi01-debug.github.io/
 
+**Recent work**
+- **Economics Expert Contributor, research-level AI evaluation** (Nov – Dec 2026): 47 research-level economics prompts across nine theory fields, 44 of 47 (94%) cleared quality control on first submission; paired review of long-form model responses. [Summary and sample](https://sksaggi01-debug.github.io/work-samples/research-prompt-review.html)
+
 **Current work**
 - **Economics Expert, AI model training & evaluation** (Oct 2025 – present): task authoring with rubrics and reference solutions; pairwise text and image comparisons; rubric-based scoring for RLHF.
 - **Expert Contributor and Reviewer, economics LLM benchmark** (May 2026 – present): 100+ approved graduate-level benchmark questions with ten answer choices, worked rationales and citations; peer review, LLM response review and adjudication.
