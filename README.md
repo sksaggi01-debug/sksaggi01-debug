@@ -3,14 +3,18 @@ Economist · AI model evaluator · Educator — Leander, Texas
 
 Ph.D. in Economics with 17+ years of teaching. I write and review graduate-level economics problems for training and benchmarking frontier AI models, and I build interactive teaching tools for my courses at Austin Community College.
 
-**Portfolio:** https://sksaggi01-debug.github.io/
+**Portfolio:** https://sksaggi01-debug.github.io/ · **Resume:** https://sksaggi01-debug.github.io/resume.html
 
-**Recent work**
-- **Economics Expert Contributor, research-level AI evaluation** (Nov – Dec 2026): 47 research-level economics prompts across nine theory fields, 44 of 47 (94%) cleared quality control on first submission; paired review of long-form model responses. [Summary and sample](https://sksaggi01-debug.github.io/work-samples/research-prompt-review.html)
+**Recognition**
+- **Mercor 2026: Gold-tier expert.** Top 8% of paid experts by 2026 earnings; Top 9% of experts in Life, Physical, and Social Science; Top 9% of experts in the United States (Mercor year in review, Jan 1 – Nov 30, 2026).
+- **micro1 certificate** (Dec 2026) for outstanding performance in micro1's AI interview.
 
-**Current work**
-- **Economics Expert, AI model training & evaluation** (Oct 2025 – present): task authoring with rubrics and reference solutions; pairwise text and image comparisons; rubric-based scoring for RLHF.
-- **Expert Contributor and Reviewer, economics LLM benchmark** (May 2026 – present): 100+ approved graduate-level benchmark questions with ten answer choices, worked rationales and citations; peer review, LLM response review and adjudication.
+**AI evaluation work**
+- **Economics Expert, AI Model Training & Evaluation — Mercor** (Oct 2025 – present): task authoring with rubrics and reference solutions; rubric-based scoring and written feedback for RLHF; pairwise comparisons of model responses.
+- **Expert Contributor and Reviewer, Economics — Snorkel AI** (May 2026 – present): 20 approved graduate-level benchmark questions with ten answer choices, worked solutions and citations; peer review, LLM response review and adjudication.
+- **Economics Expert, Research-Level Evaluation — Handshake AI** (Nov – Dec 2026, completed): research-level economics prompts and paired review of long-form model responses. [Summary and sample](https://sksaggi01-debug.github.io/work-samples/research-prompt-review.html)
+
+**Teaching**
 - **Austin Community College** — Adjunct Associate Professor, Principles of Micro and Macro (Sep 2022 – present).
 
 **Featured**
